@@ -1,0 +1,14 @@
+{
+  "name": "my-year-planner",
+  "version": "1.0.0",
+  "description": "A polished yearly planning dashboard",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "vite build"
+  },
+  "devDependencies": {
+    "vite": "^8.4.6"
+  }
+}
