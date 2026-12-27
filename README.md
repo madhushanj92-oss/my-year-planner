@@ -11,4 +11,6 @@ npm run dev
 
 ## Deployment
 
-Every push to `main` builds and deploys the app to GitHub Pages.
+Every push to `main` builds the app and publishes it to the `gh-pages` branch.
+In repository Settings → Pages, choose **Deploy from a branch**, then select
+`gh-pages` and `/(root)` as the folder.
